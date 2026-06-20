@@ -1,0 +1,14 @@
+Package: SmartTravelR
+Type: Package
+Title: Intelligent Travel Planner
+Version: 0.1.0
+Author: Khasha Meganakshtra
+Maintainer: Khasha <kmeganakshtra@gmail.com>
+Description: Travel planner using clustering, PCA, recommendation and simulation.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: ggplot2, stats, shiny
+RoxygenNote: 7.3.3
+NeedsCompilation: no
+Packaged: 2026-04-04 10:50:38 UTC; meganakshtra
+Depends: R (>= 3.5.0)
